@@ -39,3 +39,7 @@ build/
 /.idea/
 /.mvn/
 /.walicode/memory/core_memory.json
+
+### 运行时产物（事件日志 / 沙箱工作区）###
+events/
+sandbox/
